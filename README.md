@@ -15,3 +15,19 @@ Proyecto para Técnicas de Procesamiento Digital de Imágenes y Prácticas Profe
 
 - Python 3.10+
 - OpenCV / Pillow / NumPy
+
+
+## Avance de febrero: tramado AM (DEMO)
+
+El cálculo puro está en src/flexo_img/domain/halftone.py; recibe una matriz de grises, LPI, PPP de salida y ángulo, y devuelve píxeles binarios (0 tinta, 255 sin tinta). La comparación y sus límites se describen en docs/tramado-demo.md.
+
+Para repetirla desde esta rama:
+
+    python3.12 -m venv .venv
+    .venv/bin/python -m pip install Pillow==13.0.0 pytest==9.1.1 ruff==0.16.2
+    PYTHONPATH=src .venv/bin/python -m pytest -q
+    .venv/bin/ruff check --select E4,E7,E9,F,I,UP,B,SIM,C4,PIE src tests scripts
+    .venv/bin/ruff format --check src tests scripts
+    PYTHONPATH=src .venv/bin/python scripts/demo_halftone.py
+
+La imagen evidencia/tramado/comparacion_K_30-60LPI_DEMO.png compara 30 y 60 LPI con los demás parámetros fijos. Las salidas son DEMO, no archivos validados para una máquina.
