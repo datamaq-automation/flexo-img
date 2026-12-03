@@ -14,3 +14,4 @@ htmlcov/
 *.jpg
 *.pdf
 !tests/fixtures/**
+!evidencia/tramado/**
