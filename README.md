@@ -15,3 +15,10 @@ Proyecto para Técnicas de Procesamiento Digital de Imágenes y Prácticas Profe
 
 - Python 3.10+
 - OpenCV / Pillow / NumPy
+
+
+## Issue #6: resolución efectiva (DEMO)
+
+El cálculo de resolución se aplica a los píxeles originales y al tamaño final de impresión; no usa los PPP del archivo exportado. Ver [el informe y los límites](docs/resolucion-efectiva-issue-6.md). Para ejecutar las pruebas de esta regla:
+
+    PYTHONPATH=src python3 -m pytest -q tests/test_domain_resolucion.py
